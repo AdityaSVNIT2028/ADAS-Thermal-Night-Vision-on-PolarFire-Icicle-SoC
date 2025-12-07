@@ -1,0 +1,13 @@
+# FLIR Thermal Dataset (YOLO format)
+path: /content/drive/MyDrive/datasets/thermal8_bit_yolo
+
+train: images/train
+val: images/val
+
+nc: 4
+names:
+  - person      # class 0
+  - bicycle     # class 1
+  - car         # class 2
+  - dog         # class 16 (mapped to index 3)
+
